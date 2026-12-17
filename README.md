@@ -15,7 +15,10 @@ Repository นี้จัดทำขึ้นเพื่อส่งแบบ
 
 ## 📁 โครงสร้างโปรเจกต์
 - [📂 Multithreading](./Multithreading) : บรรจุไฟล์ซอร์สโค้ดและรูปภาพของแบบฝึกหัดที่ 1
+- <img width="845" height="136" alt="multi" src="multi.png" />
+
 - [📂 Asynchronous](./Asynchronous) : บรรจุไฟล์ซอร์สโค้ดและรูปภาพของแบบฝึกหัดที่ 2
+- <img width="845" height="136" alt="multi" src="Asynchronous.png" />
 
 ---
 
